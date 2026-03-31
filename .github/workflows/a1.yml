@@ -27,7 +27,7 @@ jobs:
         env:
           repo_token: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python expno5.py  
+          python model1.py  
           echo "Model Metrics" > report.md
           cat metrics.txt >> report.md
           echo "Model Performance" >> report.md
